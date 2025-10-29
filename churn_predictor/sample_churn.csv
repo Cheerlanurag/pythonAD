@@ -1,0 +1,9 @@
+customer_id,tenure,monthly_charges,total_charges,contract,churn
+C0001,5,56.95,289.75,month-to-month,Yes
+C0002,2,53.85,108.2,month-to-month,No
+C0003,45,42.30,1903.5,two-year,No
+C0004,8,70.35,562.8,one-year,Yes
+C0005,12,89.10,1069.2,month-to-month,No
+C0006,24,76.15,1827.6,one-year,No
+C0007,3,65.80,197.4,month-to-month,Yes
+C0008,18,50.00,900,one-year,No

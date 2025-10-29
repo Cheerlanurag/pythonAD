@@ -1,0 +1,7 @@
+gradio>=4.22.0
+# core diffusion stack
+diffusers>=0.27.0
+transformers>=4.41.0
+accelerate>=0.30.0
+safetensors>=0.4.3
+requests>=2.31.0

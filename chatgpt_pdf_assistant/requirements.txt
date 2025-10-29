@@ -1,0 +1,10 @@
+streamlit>=1.38.0
+PyPDF2>=3.0.1
+langchain>=0.2.12
+langchain-community>=0.2.11
+langchain-openai>=0.1.17
+langchain-anthropic>=0.1.11
+anthropic>=0.34.0
+chromadb>=0.5.4
+sentence-transformers>=3.0.1
+scikit-learn>=1.4.0

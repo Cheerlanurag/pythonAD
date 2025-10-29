@@ -1,0 +1,56 @@
+﻿# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Streamlit
+.streamlit/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE/editor
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local data/cache/artifacts
+.vectordb/
+*.pkl
+*.pickle
+*.joblib
+
+# Environment files
+.env
+.env.*
+
+# Logs
+logs/
+*.log
+
+# Project-specific large datasets
+fraud_detection/AIML Dataset.csv
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/
+
+# VS Code
+.vscode/
+
+# Temp uploads (legacy)
+.tmp_pdf.pdf
